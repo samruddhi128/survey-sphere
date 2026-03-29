@@ -1,0 +1,120 @@
+/* 1. Basic Reset and Background */
+* {
+    box-sizing: border-box; /* Makes padding and borders not increase the total width/height */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f3ff; /* A soft background */
+    color: #333333; /* Dark gray text for good readability */
+    line-height: 1.6;
+}
+
+/* 2. Container Styling (The White Card) */
+.survey-container {
+    max-width: 600px; /* The form won't get wider than 600 pixels */
+    margin: 40px auto; /* Centers the box horizontally and gives it top/bottom space */
+    background-color: #ffffff; /* White background for the form area */
+    padding: 30px;
+    border-radius: 8px; /* Rounds the corners of the box slightly */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow to make it 'pop' */
+}
+
+/* 3. Headings and Text */
+h1 {
+    text-align: center; /* Centers the main title */
+    color: #7c3aed; /* A nice shade of purple */
+    margin-bottom: 5px;
+}
+
+#description {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+    font-style: italic;
+}
+
+/* 4. Form Groups (Spacing) */
+.form-group {
+    margin-bottom: 20px; /* Adds space between each question block */
+}
+
+/* 5. Labels */
+label {
+    display: block; /* Puts labels on their own line above the input */
+    margin-bottom: 5px;
+    font-weight: 600; /* Makes the question text slightly bold */
+}
+
+/* Regular inputs, dropdowns, and text areas */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 100%; /* Makes inputs take up the full width of the form */
+    padding: 10px;
+    border: 1px solid #ccc; /* A light gray border */
+    border-radius: 4px; /* Slightly rounded edges on inputs */
+    font-family: inherit; /* Uses the same font as the rest of the page */
+}
+
+/* When the user clicks inside an input box */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #8b5cf6; /* Changes border to purple */
+    box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.2); /* Adds a soft purple glow */
+}
+
+/* Text area specific */
+textarea {
+    min-height: 120px; /* Makes the comment box decently tall to start */
+    resize: vertical; /* Allows the user to only resize it up and down */
+}
+
+/* 6. Radio and Checkbox Labels */
+.radio-label, .checkbox-label {
+    display: flex; /* Aligns the dot/box and text nicely */
+    align-items: center; /* Centers them vertically */
+    font-weight: normal; /* Removes the bold from these specific labels */
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+/* Adds space between the circle/square and the text */
+.radio-label input, .checkbox-label input {
+    margin-right: 10px;
+}
+
+/* 7. The Submit Button */
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #8b5cf6; /* Purple background */
+    color: white; /* White text */
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer; /* Changes the mouse to a pointing hand */
+    transition: background-color 0.2s ease; /* Makes color change smooth */
+}
+
+.submit-button:hover {
+    background-color: #7c3aed; /* Darkens the button slightly when hovering */
+}
+
+/* 8. Asset Image and Icon Styling */
+.header-image {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.btn-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    vertical-align: middle; /* Aligns the icon nicely with the text */
+}
